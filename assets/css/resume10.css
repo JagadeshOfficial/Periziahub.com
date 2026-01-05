@@ -1,0 +1,57 @@
+body-10 {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+}
+
+.resume-container-10 {
+  display: flex;
+  max-width: 900px;
+  margin: 20px auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background: #fff;
+}
+
+.left-panel-10, .right-panel-10 {
+  padding: 20px;
+}
+
+.left-panel-10 {
+  background-color: #256e8a;
+  color: #fff;
+  width: 35%;
+}
+
+.right-panel-10 {
+  width: 65%;
+}
+
+.profile-image-10 img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+h2-10 {
+  border-bottom: 2px solid #fff;
+  margin-bottom: 10px;
+}
+
+h1-10, h3-10 {
+  margin: 0;
+  color: #333;
+}
+
+ul-10 {
+  list-style: none;
+  padding: 0;
+}
+
+.skills-10 div {
+  margin: 5px 0;
+}
+
+.skills-10 div:after {
+  content: '●●●●●';
+}

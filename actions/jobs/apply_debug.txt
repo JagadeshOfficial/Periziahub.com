@@ -1,0 +1,3 @@
+--- New Application Request ---
+Job ID: 9, Email: jagadeswararaovana@gmail.com
+Outcome: Success. Query executed.

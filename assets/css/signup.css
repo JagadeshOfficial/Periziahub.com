@@ -1,0 +1,106 @@
+body {
+    background: linear-gradient(120deg, #4b6cb7, #182848);
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+/* Container for the Home button and Already have an account link */
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+/* Style for the Home button */
+.btn-home {
+    background-color: #ffffff;
+    color: #4b6cb7;
+    font-weight: bold;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+    background-color: #f1f1f1;
+    color: #182848;
+}
+
+/* Style for the Already have an account link */
+.already-account {
+    color: #4b6cb7;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    margin-left: auto; /* Align the link to the right */
+}
+
+.already-account:hover {
+    color: #182848;
+}
+
+/* Form styling */
+.form-signin {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    color: #000;
+}
+
+/* Spacing for form fields */
+.form-control {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.form-row .form-control {
+    margin-bottom: 20px; /* Gap between fields */
+}
+/* Container for the Home button and Already have an account link */
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+/* Style for the Home button */
+.btn-home {
+    background-color: #ffffff;
+    color: #4b6cb7;
+    font-weight: bold;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn-home:hover {
+    background-color: #f1f1f1;
+    color: #182848;
+}
+
+/* Style for the Already have an account link, now styled like the Home button */
+.already-account {
+    background-color: #ffffff;
+    color: #4b6cb7;
+    font-weight: bold;
+    padding: 8px 16px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    margin-left: auto; /* Align the link to the right */
+}
+
+.already-account:hover {
+    background-color: #f1f1f1;
+    color: #182848;
+}

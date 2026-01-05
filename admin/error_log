@@ -1,0 +1,12 @@
+[07-Feb-2025 16:26:52 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/judicial/public_html/periziahub.com/admin/include/sidebar.php:3
+Stack trace:
+#0 /home/judicial/public_html/periziahub.com/admin/include/sidebar.php(3): mysqli_connect('localhost', 'root', Object(SensitiveParameterValue), 'periziahub')
+#1 /home/judicial/public_html/periziahub.com/admin/admin_dashboard.php(4): include('/home/judicial/...')
+#2 {main}
+  thrown in /home/judicial/public_html/periziahub.com/admin/include/sidebar.php on line 3
+[07-Feb-2025 16:30:18 UTC] PHP Warning:  Undefined array key "email" in /home/judicial/public_html/periziahub.com/admin/logout.php on line 11
+[07-Feb-2025 16:39:49 UTC] PHP Warning:  Undefined array key "email" in /home/judicial/public_html/periziahub.com/admin/logout.php on line 11
+[07-Feb-2025 16:41:57 UTC] PHP Warning:  Undefined array key "email" in /home/judicial/public_html/periziahub.com/admin/logout.php on line 11
+[07-Feb-2025 16:43:19 UTC] PHP Warning:  Undefined array key "email" in /home/judicial/public_html/periziahub.com/admin/logout.php on line 11
+[07-Feb-2025 16:45:31 UTC] PHP Warning:  Undefined array key "email" in /home/judicial/public_html/periziahub.com/admin/logout.php on line 11
+[07-Feb-2025 18:11:30 UTC] PHP Warning:  Undefined array key "email" in /home/judicial/public_html/periziahub.com/admin/logout.php on line 11
